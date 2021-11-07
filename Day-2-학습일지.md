@@ -29,9 +29,9 @@ public static void main(String[] args) throws IOException{
 출력 결과
 ```
 이름 입력 :
-ddf
+문종호
 나이 입력: 
-25
-ddf
-25
+32
+문종호
+32
 ```
