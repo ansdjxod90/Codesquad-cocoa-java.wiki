@@ -139,3 +139,7 @@ public class Main{
 
 - 즉, 다시 말해 main 메서드에서 넘긴 값과 swap 메서드 인자로 넘겨받은 값에 새로운 인스턴스를 할당해버리면 서로 다른 주소 값을 참조하고 있기 때문에 Call By Reference에서 테스트했던 것과는 다른 결과가 나오게 된다.
 - 만약 Java가 Call By Reference였다면 swap 메서드 내부에 생성된 지역변수에 또 다른 인스턴스를 생성 후 할당했을 시 위에 Call By Reference와 동일한 결과가 나왔어야 했다.
+
+참고자료 출처
+- https://stackoverflow.com/questions/1788923/parameter-vs-argument
+- https://kim-jong-hyun.tistory.com/81
